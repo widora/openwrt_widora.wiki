@@ -8,7 +8,7 @@ xz-utils vim
 $ git clone https://github.com/widora/openwrt_widora.git
 # 3.update the feeds
 $ cd openwrt_widora
-$ ./scripts/feeds update
+$ ./scripts/feeds update -a
 $ ./scripts/feeds install -a
 # 4.config
 $ make menuconfig
